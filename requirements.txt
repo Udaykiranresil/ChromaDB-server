@@ -1,0 +1,2 @@
+chromadb==0.5.0
+uvicorn[standard]==0.29.0
